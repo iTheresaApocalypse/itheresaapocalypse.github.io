@@ -1,6 +1,9 @@
 // Read the independently published snapshot directly, without waiting for a
 // Pages rebuild or requiring visitors to reach the statistics backend.
 const endpoint = 'https://raw.githubusercontent.com/iTheresaApocalypse/itheresaapocalypse.github.io/master/assets/data/publication-statistics.json';
+// The same-origin copy covers networks that cannot reach GitHub's raw domain.
+// Both responses may arrive in either order; per-metric timestamps decide.
+const endpoints = [endpoint, '/assets/data/publication-statistics.json'];
 let pending = false;
 
 function validUpdate(value, timestamp, previous) {
@@ -12,7 +15,8 @@ async function refreshPublicationStatistics() {
   if (pending || document.hidden) return;
   pending = true;
   try {
-    const response = await fetch(`${endpoint}?minute=${Math.floor(Date.now() / 60000)}`, { cache: 'no-store', signal: AbortSignal.timeout(15000) });
+    await Promise.allSettled(endpoints.map(async url => {
+    const response = await fetch(`${url}?minute=${Math.floor(Date.now() / 60000)}`, { cache: 'no-store', signal: AbortSignal.timeout(15000) });
     if (!response.ok) return;
     const data = await response.json();
     for (const element of document.querySelectorAll('[data-github-stars]')) {
@@ -31,6 +35,7 @@ async function refreshPublicationStatistics() {
       element.setAttribute('aria-label', element.getAttribute('aria-label').replace(/^\d+/, String(metric.total)));
       element.title = element.title.replace(/ · updated .*$/, ` · updated ${metric.updated_at} · daily at 08:17 Beijing time`);
     }
+    }));
   } catch {
     // Keep the rendered snapshot or last successful response during outages.
   } finally { pending = false; }

@@ -8,6 +8,9 @@ The homepage polls this public GitHub raw snapshot every 30 seconds while visibl
 without waiting for Pages to rebuild or visiting the statistics backend. A minute
 cache key avoids retaining an earlier daily response. Older or invalid metric
 values never replace newer displayed values; fetch failures retain the last view.
+The same-origin Pages snapshot is fetched concurrently for networks that cannot
+reach the raw domain. That fallback becomes fresh after Pages finishes building;
+the newest successful timestamp wins regardless of response order.
 
 `.github/workflows/update-homepage-stats.yml` remains a secondary backup for the
 build-time JSON/HTML snapshots. GitHub may delay this backup's scheduled jobs.
