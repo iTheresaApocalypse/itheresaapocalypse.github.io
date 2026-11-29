@@ -321,3 +321,4 @@ redirect_from:
 {% include pub-video-script.html %}
 
 <script type="module" src="{{ '/assets/js/visitor-globe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script type="module" src="{{ '/assets/js/publication-statistics.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

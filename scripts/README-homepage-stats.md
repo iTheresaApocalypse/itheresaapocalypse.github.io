@@ -1,9 +1,16 @@
 # Homepage publication statistics
 
 Selected papers show stars from their linked GitHub repository.
-`.github/workflows/update-homepage-stats.yml` runs daily at 08:17 Asia/Shanghai
-(00:17 UTC), on updater changes, or through Actions' Run workflow button.
-GitHub may delay scheduled jobs when its runners are busy.
+The primary updater is an independent Sites cloud task scheduled for 08:17
+Asia/Shanghai. It calls the Visitor Observatory's `refresh_publication_statistics`
+tool to persist all counts and publish `assets/data/publication-statistics.json`.
+The homepage polls this public GitHub raw snapshot every 30 seconds while visible,
+without waiting for Pages to rebuild or visiting the statistics backend. A minute
+cache key avoids retaining an earlier daily response. Older or invalid metric
+values never replace newer displayed values; fetch failures retain the last view.
+
+`.github/workflows/update-homepage-stats.yml` remains a secondary backup for the
+build-time JSON/HTML snapshots. GitHub may delay this backup's scheduled jobs.
 
 `scripts/update_homepage_stats.py` reads GitHub's official `stargazers_count`
 and Hugging Face's official
@@ -43,8 +50,8 @@ Jekyll publishing setup remains in use.
 
 All counters and their last successful update times are rendered into the
 page HTML, including accessible labels and tooltip timestamps. Hover over a
-download number to see its scope and last successful update time. Visitors do
-not make GitHub/Hugging Face API calls or cache these counters in localStorage.
+download number to see its scope and last successful update time. Visitors read the public raw snapshot; they do not make GitHub/Hugging Face
+count API calls or cache these counters in localStorage.
 Failed metrics retain their last count and timestamp; successful metrics are
 still published and the job reports the failures. The updater retries network
 errors and rejects missing models, duplicate records, invalid counts and
@@ -86,7 +93,8 @@ conversions must be reviewed and added to the appropriate JSON list. The daily
 job automatically refreshes counts for all listed repositories; it does not
 automatically include unreviewed models.
 
-There is no Codex task or browser dependency. Daily snapshots are retained in
+The independent cloud task does not require a local computer or browser.
+Daily snapshots are retained in
 Git history. Days without visitors do not cause missing lifetime downloads:
 the updater reads the total maintained by Hugging Face. This does not reconstruct a
 day-by-day historical series. For rolling counts M(t), the difference
