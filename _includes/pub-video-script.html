@@ -1,54 +1,74 @@
 <script>
 (function () {
-  var videos = document.querySelectorAll(".home-pub-video");
-  if (!videos.length) return;
+  var previews = document.querySelectorAll(".home-pub-video, .home-pub-animation");
+  if (!previews.length) return;
 
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var visibleVideos = new Set();
+  var states = Array.from(previews, function (media) {
+    return { media: media, video: media.tagName === "VIDEO", visible: false,
+      introDone: false, timer: null, delay: Number(media.getAttribute("data-intro-delay")) || 0 };
+  });
 
-  function updateVideo(video) {
-    if (reducedMotion.matches || document.hidden || !visibleVideos.has(video)) {
-      video.pause();
-      if (reducedMotion.matches) video.classList.remove("is-playing");
-      return;
-    }
-    if (!video.getAttribute("src")) video.src = video.getAttribute("data-src");
-    video.muted = true;
-    video.play().catch(function () {});
+  function active(state) {
+    return state.visible && !document.hidden && !reducedMotion.matches;
   }
 
-  videos.forEach(function (video) {
-    video.addEventListener("playing", function () {
-      video.classList.add("is-playing");
+  function update(state) {
+    var media = state.media;
+    if (!active(state)) {
+      clearTimeout(state.timer);
+      state.timer = null;
+      if (state.video) media.pause();
+      if (reducedMotion.matches) {
+        media.classList.remove("is-playing");
+        if (!state.video) media.removeAttribute("src");
+      }
+      return;
+    }
+    if (!state.introDone && state.delay) {
+      if (state.timer === null) {
+        state.timer = setTimeout(function () {
+          state.timer = null;
+          state.introDone = true;
+          update(state);
+        }, state.delay);
+      }
+      return;
+    }
+    if (!media.getAttribute("src")) media.src = media.getAttribute("data-src");
+    if (state.video) {
+      media.muted = true;
+      media.play().catch(function () {});
+    } else if (media.complete && media.naturalWidth > 0) {
+      media.classList.add("is-playing");
+    }
+  }
+
+  states.forEach(function (state) {
+    state.media.addEventListener(state.video ? "playing" : "load", function () {
+      if (active(state)) state.media.classList.add("is-playing");
     });
-    video.addEventListener("error", function () {
-      video.classList.remove("is-playing");
+    state.media.addEventListener("error", function () {
+      state.media.classList.remove("is-playing");
     });
   });
 
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) visibleVideos.add(entry.target);
-        else visibleVideos.delete(entry.target);
-        updateVideo(entry.target);
+        var state = states.find(function (item) { return item.media === entry.target; });
+        state.visible = entry.isIntersecting;
+        update(state);
       });
     });
-    videos.forEach(function (video) { observer.observe(video); });
+    states.forEach(function (state) { observer.observe(state.media); });
   } else {
-    videos.forEach(function (video) {
-      visibleVideos.add(video);
-      updateVideo(video);
-    });
+    states.forEach(function (state) { state.visible = true; update(state); });
   }
 
-  document.addEventListener("visibilitychange", function () {
-    videos.forEach(updateVideo);
-  });
+  document.addEventListener("visibilitychange", function () { states.forEach(update); });
   if (reducedMotion.addEventListener) {
-    reducedMotion.addEventListener("change", function () {
-      videos.forEach(updateVideo);
-    });
+    reducedMotion.addEventListener("change", function () { states.forEach(update); });
   }
 })();
 </script>

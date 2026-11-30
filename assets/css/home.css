@@ -91,6 +91,12 @@ h2 { margin: 0 0 16px; color: #111; font: 700 24px/1.3 var(--font-heading); }
 .home-pub-figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .home-pub-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; opacity: 0; pointer-events: none; }
 .home-pub-video.is-playing { opacity: 1; }
+.home-pub-video[data-intro-delay] { transition: opacity 650ms ease; }
+.home-pub-figure .home-pub-animation { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; opacity: 0; pointer-events: none; transition: opacity 650ms ease; }
+.home-pub-figure .home-pub-animation.is-playing { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .home-pub-video[data-intro-delay], .home-pub-figure .home-pub-animation { opacity: 0 !important; transition: none; }
+}
 .home-pub-copy { min-width: 0; }
 .home-pub-title { margin: 0; color: #111; font: 700 16px/1.35 var(--font-heading); }
 .home-pub-title a { color: inherit; }
