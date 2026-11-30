@@ -4,6 +4,20 @@ These silent previews use public videos from the author's project pages. The
 full source frame is preserved with scaling and padding, never cropping.
 MP4 encoding: H.264, 20 fps, with metadata at the start for playback.
 
+## Cover loops (homepage)
+
+The homepage uses `images/previews/gamescaling-cover-loop.gif` (720 × 456)
+and `images/previews/gamer-cover-loop.gif` (480 × 270), both at 10 fps with
+infinite looping. Each GIF contains the supplied cover for two seconds,
+a 0.6-second crossfade, the complete existing gameplay clip at its original
+speed, and a 0.6-second crossfade back to the cover. A final 0.1-second cover
+frame joins the next loop without a jump. The frame is fitted without cropping.
+These transitions are baked into the files and do not depend on JavaScript.
+Reduced-motion viewers see the corresponding `*-cover.png` instead.
+
+Rebuild with `python3 scripts/build_publication_cover_loops.py --ffmpeg /path/to/ffmpeg`.
+Original gameplay assets below remain as inputs and for existing links.
+
 ## Gamer
 
 Project: https://mihoyo-gamer.github.io/
@@ -14,8 +28,8 @@ Source: https://pub-8f40caf469454640ab053ec876fb1f49.r2.dev/videos/overview/game
 film: a single game expands into a mosaic of many games, ending before the
 large DIVERSITY title appears. Original in-video narration captions remain.
 The full frame is preserved in a 480 × 270, 10 fps looping GIF.
-`images/previews/gamer-diversity.jpg`, extracted at 184s, is the static image
-shown when the viewer prefers reduced motion.
+`images/previews/gamer-diversity.jpg`, extracted at 184s, is the previous static
+poster, retained for existing links.
 
 ## GameScaling
 
