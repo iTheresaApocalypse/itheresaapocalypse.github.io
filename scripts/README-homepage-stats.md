@@ -30,7 +30,8 @@ creation: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
 - GameDojo Benchmark & Dataset: lifetime downloads of `THUSI-Lab/GameDojo`
   (one dataset repository shared by the benchmark and dataset).
 - GameDojo Model: lifetime downloads of `THUSI-Lab/GameDojo-4B` plus the reviewed
-  community conversion `mradermacher/GameDojo-4B-GGUF` (two repositories total).
+  community conversions `mradermacher/GameDojo-4B-GGUF` and
+  `bartowski/THUSI-Lab_GameDojo-4B-GGUF` (three repositories total).
 - Video-Arena: lifetime downloads of `THUSI-Lab/Video-Arena` (dataset).
 - Towards Spatial Supersensing in the Wild: lifetime downloads of
   `THUSI-Lab/VSI-Super-Wild` (dataset).
@@ -80,9 +81,15 @@ The community list was reviewed on 2026-11-28:
 
 Reviewed on 2026-11-28: [mradermacher/GameDojo-4B-GGUF](https://huggingface.co/mradermacher/GameDojo-4B-GGUF)
 declares `base_model:quantized:THUSI-Lab/GameDojo-4B`, links the official source
-in its model card, and contains GGUF quantized weights. Both the name search and
-the official model's declared base-model relationship search returned this one
-community conversion.
+in its model card, and contains GGUF quantized weights. It was the only reviewed
+community conversion in the initial list.
+
+Added on 2026-12-05: [bartowski's GGUF conversion](https://huggingface.co/bartowski/THUSI-Lab_GameDojo-4B-GGUF)
+declares `base_model: THUSI-Lab/GameDojo-4B` and `base_model_relation: quantized`,
+links the official source model, and provides GGUF weight files. Its complete
+repository-level lifetime download count is included once, alongside the
+official model and mradermacher's conversion. The daily cloud updater and the
+GitHub backup both consume this same explicit configuration list.
 
 ## Inclusion and update policy
 

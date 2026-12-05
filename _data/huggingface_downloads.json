@@ -45,10 +45,11 @@
       "THUSI-Lab/GameDojo-4B"
     ],
     "community_repositories": [
-      "mradermacher/GameDojo-4B-GGUF"
+      "mradermacher/GameDojo-4B-GGUF",
+      "bartowski/THUSI-Lab_GameDojo-4B-GGUF"
     ],
-    "total": 1300,
-    "updated_at": "2026-12-04T01:03:28Z"
+    "total": 7859,
+    "updated_at": "2026-12-05T06:37:35Z"
   },
   "video_arena": {
     "kind": "datasets",
