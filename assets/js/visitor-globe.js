@@ -148,12 +148,18 @@ if (root) {
       // Previewing localhost never sends visitor telemetry to production.
       if (record && production && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl) {
         const visitUrl = new URL('visit', url.href.replace(/visitor-globe\/?$/, ''));
-        response = await fetch(visitUrl, {
-          method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ sessionId: sessionId() }), credentials: 'omit',
-          signal: AbortSignal.timeout(8000),
-        });
-      } else response = await fetch(url, { credentials: 'omit', signal: AbortSignal.timeout(8000) });
+        try {
+          response = await fetch(visitUrl, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ sessionId: sessionId() }), credentials: 'omit',
+            signal: AbortSignal.timeout(8000),
+          });
+          if (!response.ok) throw new Error('Visit recording unavailable');
+          applyStats(await response.json());
+          return;
+        } catch { /* Recording failures must not hide readable aggregate counts. */ }
+      }
+      response = await fetch(url, { credentials: 'omit', signal: AbortSignal.timeout(8000) });
       if (!response.ok) throw new Error('Statistics unavailable');
       applyStats(await response.json());
     } catch {

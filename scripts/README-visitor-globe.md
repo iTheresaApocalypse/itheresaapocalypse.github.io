@@ -50,6 +50,11 @@ counts every minute. Tracking is enabled only on
 `itheresaapocalypse.github.io`; localhost previews only read data. DNT/GPC
 opt-out signals disable recording but allow the globe to be viewed.
 
+Use the current canonical backend hostname (`kuan-visitor-observatory.kuanzhang2004.chatgpt.site`)
+directly. The old `swiftguppy9` alias redirects, which prevents browser CORS
+preflights from completing. If recording a visit fails, the frontend separately
+reads aggregate counts so a failed POST does not hide existing statistics.
+
 ## Counting rules
 
 “Visits” means browsing sessions, not pageviews or unique people. A random
