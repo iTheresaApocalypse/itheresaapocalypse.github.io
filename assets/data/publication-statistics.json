@@ -1,72 +1,72 @@
 {
-  "scheduled_for": "2026-12-15T00:17:00.000Z",
+  "scheduled_for": "2026-12-16T00:17:00.000Z",
   "timezone": "Asia/Shanghai",
   "complete": true,
-  "last_attempt": "2026-12-15T00:17:11.624Z",
+  "last_attempt": "2026-12-16T00:28:55.643Z",
   "retry_after": null,
   "errors": [],
   "github_stars": {
     "gamescaling": {
       "repository": "THUSI-Lab/GameScaling",
-      "stars": 642,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "stars": 643,
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "video_arena": {
       "repository": "THUSI-Lab/VideoArena",
       "stars": 12,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "survey": {
       "repository": "THUSI-Lab/Awesome-LFMs-Play-Games",
       "stars": 63,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "gameverse": {
       "repository": "THUSI-Lab/GameVerse",
       "stars": 54,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "vsi_super_wild": {
       "repository": "THUSI-Lab/VSI-Super-Wild",
       "stars": 23,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "handling": {
       "repository": "iTheresaApocalypse/IDO",
       "stars": 9,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "gamer": {
       "repository": "RainBowLuoCS/Gamer",
-      "stars": 1767,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "stars": 1734,
+      "updated_at": "2026-12-16T00:28:55.643Z"
     },
     "gamedojo": {
       "repository": "THUSI-Lab/GameDojo",
-      "stars": 28,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "stars": 29,
+      "updated_at": "2026-12-16T00:28:55.643Z"
     }
   },
   "huggingface_downloads": {
     "gamescaling": {
-      "total": 63993,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "total": 64450,
+      "updated_at": "2026-12-16T00:22:31.811Z"
     },
     "gamedojo_dataset": {
-      "total": 11450,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "total": 11640,
+      "updated_at": "2026-12-16T00:22:31.811Z"
     },
     "gamedojo_model": {
-      "total": 10372,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "total": 10703,
+      "updated_at": "2026-12-16T00:22:31.811Z"
     },
     "video_arena": {
-      "total": 2887,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "total": 2916,
+      "updated_at": "2026-12-16T00:22:31.811Z"
     },
     "vsi_super_wild": {
-      "total": 4829,
-      "updated_at": "2026-12-15T00:17:11.624Z"
+      "total": 4868,
+      "updated_at": "2026-12-16T00:22:31.811Z"
     }
   }
 }
