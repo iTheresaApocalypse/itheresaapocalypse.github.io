@@ -82,7 +82,7 @@ redirect_from:
     <p class="home-pub-flags"><a class="home-pub-highlight" href="https://huggingface.co/papers/2610.28698" target="_blank" rel="noopener noreferrer">{% include huggingface-icon.html %} Hugging Face Daily Paper #3</a><span class="home-pub-media"><span class="home-pub-media-label">Media:</span><a class="home-pub-media-link" href="https://x.com/HuggingPapers/status/2114389331456499796" target="_blank" rel="noopener noreferrer" title="HuggingPapers on X">Hugging Face</a>{% for coverage in site.data.gamescaling_media %}<a class="home-pub-media-link" href="{{ coverage.url | escape }}" target="_blank" rel="noopener noreferrer" title="{% if coverage.date %}{{ coverage.date }} · {% endif %}{{ coverage.attribution | escape }} · {{ coverage.title | escape }}">{{ coverage.label }}</a>{% endfor %}</span></p>
     <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.28698" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Scaling in Games:</span><span class="paper-title-subtitle">Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds</span></a></h3>
     <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Yukun Chen<sup>*</sup>, Zhihao Yang<sup>*</sup>, Yue Su, Xiangnan Wu, Zirong Chen, Run Luo, Jinkun Hou, Tao Tan, Yinhe Zheng<sup>†</sup>, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, Y. Chen<sup>*</sup>, Z. Yang<sup>*</sup>, Y. Su, X. Wu, Z. Chen, R. Luo, J. Hou, T. Tan, Y. Zheng<sup>†</sup>, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">[ICLR 2027]</p>
+    <p class="home-pub-venue home-pub-venue--accepted">ICLR 2027</p>
     <div class="home-pub-links">
 <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.28698" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
 <a class="home-pub-link home-pub-link--project" href="https://gamescaling.github.io/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
@@ -143,7 +143,7 @@ redirect_from:
   <div class="home-pub-copy">
     <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.14158" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Video-Arena:</span><span class="paper-title-subtitle">A Scalable Agentic Video Benchmark for Spatiotemporal Capability</span></a></h3>
     <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Yukun Chen<sup>*</sup>, Zhihao Yang<sup>*</sup>, Yue Su, Xiangnan Wu, Zirong Chen, Run Luo, Tao Tan, Yinhe Zheng<sup>†</sup>, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, Y. Chen<sup>*</sup>, Z. Yang<sup>*</sup>, Y. Su, X. Wu, Z. Chen, R. Luo, T. Tan, Y. Zheng<sup>†</sup>, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">[ICLR 2027]</p>
+    <p class="home-pub-venue home-pub-venue--accepted">ICLR 2027</p>
     <div class="home-pub-links">
 <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.14158" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
 <a class="home-pub-link home-pub-link--project" href="https://videoarena-bench.github.io/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
