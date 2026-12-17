@@ -1,10 +1,9 @@
 % !TeX program = xelatex
 % Reconstructed from Kuan Zhang's public CV (2026-10-18).
 % Based on xiangrongjingujiu's Chinese Resume Template.
-% Updated 2026-10-25: survey accepted at TMLR; GameScaling title and HF highlight.
+% Updated 2026-12-17: Scaling in Games and Video-Arena accepted at ICLR 2027.
 \documentclass{resume}
 \usepackage{linespacing_fix}
-\usepackage[normalem]{ulem}
 \usepackage[hidelinks]{hyperref}
 
 % The original class provides Chinese contact labels; this CV is in English.
@@ -15,79 +14,142 @@
   \hfill \smash{\raisebox{-24bp}{\includegraphics[width={#1}\paperwidth]{images/you.png}}}\hspace{2.7375pt}%
 }
 % Match the compact heading spacing of the reference CV.
-\titlespacing*{\section}{0cm}{*0.351}{*0.35}
-\titlespacing*{\subsection}{0cm}{*0.5}{*0.2}
-\setlist[itemize]{topsep=0.25em,leftmargin=1.5pc,after=\vspace{-2.95pt}}
-\newcommand{\self}{\underline{\textbf{Kuan Zhang}}}
+\titlespacing*{\section}{0cm}{*0.8}{*0.5}
+\titlespacing*{\subsection}{0cm}{*0.65}{*0.3}
+\setlist[itemize]{topsep=0.15em,leftmargin=1.5pc,after=\vspace{-2.95pt}}
+\definecolor{publicationred}{HTML}{D52B1E}
+\newcommand{\self}{\textcolor{publicationred}{\textbf{Kuan Zhang}}}
 \newcommand{\equalcontrib}{\textsuperscript{$\ast$}}
+\newcommand{\corresponding}{\textsuperscript{$\dagger$}}
+\definecolor{websiteorange}{HTML}{E67E22}
+\definecolor{scholarblue}{HTML}{4285F4}
+\definecolor{linkedinblue}{HTML}{0A66C2}
+\newcommand{\websiteicon}{\textcolor{websiteorange}{\faGlobe}}
+\newcommand{\scholaricon}{\raisebox{-0.1ex}{\includegraphics[height=1.35ex]{images/scholar-icon.pdf}}}
+\newcommand{\linkedinicon}{\textcolor{linkedinblue}{\faLinkedinSquare}}
+\newcommand{\xicon}{\raisebox{-0.1ex}{\includegraphics[height=1.35ex]{images/x-icon.pdf}}}
+% A publication stays together: title, authors, then one sentence of contribution.
+\newcommand{\publication}[6][black]{%
+  \par\addvspace{10pt}\noindent
+  \begin{minipage}{\linewidth}
+    \raggedright
+    \textbf{\textcolor{#1}{[#2]} #3}\par
+    {\small #4\par}
+    {\small
+    \begin{itemize}[topsep=2pt,partopsep=0pt,parsep=0pt,itemsep=0pt,leftmargin=1.1em,labelsep=0.45em,after={}]
+      \item #5
+    \end{itemize}}
+    \ifthenelse{\isempty{#6}}{}{\vspace{0.15em}{\small #6\par}}
+  \end{minipage}\par
+}
+
 
 \begin{document}
-\pagenumbering{gobble}
+\pagenumbering{arabic}
 
 \name{Kuan Zhang}
-\contactInfo{(+86) 150-0846-0895}{kuanzhang2004@163.com}
-\centerline{\sffamily\large\textbf{\href{https://scholar.google.com/citations?user=jZ5fy6kAAAAJ&hl=en}{Google Scholar}}}
+\contactInfo{(+86) 150-0846-0895}{\href{mailto:kuanzhang2004@gmail.com}{kuanzhang2004@gmail.com}}
+\centerline{\sffamily\normalsize\textbf{\href{https://itheresaapocalypse.github.io/}{\websiteicon\enspace Personal Website}}\hspace{0.7em}\textperiodcentered\hspace{0.7em}\textbf{\href{https://scholar.google.com/citations?user=jZ5fy6kAAAAJ&hl=en}{\scholaricon\enspace Google Scholar}}\hspace{0.7em}\textperiodcentered\hspace{0.7em}\textbf{\href{https://www.linkedin.com/in/kuan-zhang-3091b1341/}{\linkedinicon\enspace LinkedIn}}\hspace{0.7em}\textperiodcentered\hspace{0.7em}\textbf{\href{https://x.com/kuanzhang2004}{\xicon\enspace X}}}
 \vspace{1.2ex}
 \yourphoto{0.15}
 
+\section{Research Target}
+My goal is to build \textbf{general agents that adapt to diverse virtual worlds} and \textbf{general models that generate these worlds through rendering or coding}.
+
 \section{Education}
 \datedsubsection{\textbf{Tsinghua University}, College of AI, \textit{Ph.D. Student}}{Sep.\ 2026 -- Jun.\ 2031}
-\begin{itemize}[parsep=0.5ex]
-  \item Intern at THUSI-Lab, supervised by Yiming Li.
+\begin{itemize}[parsep=0.15ex]
+  \item Supervisor: \href{https://yimingli-page.github.io/}{Prof. Yiming Li} (THUSI-Lab).
 \end{itemize}
 \datedsubsection{\textbf{Beijing Institute of Technology}, School of Computer Science, \textit{B.Eng.\ in SE}}{Sep.\ 2022 -- Jun.\ 2026}
-\begin{itemize}[parsep=0.5ex]
-  \item GPA 3.87 / 4.0, Ranked \textbf{1 / 110}
+\begin{itemize}[parsep=0.15ex]
+  \item GPA 3.9 / 4.0, Ranked \textbf{1 / 110}
   \item Intern at BIT-DataLab, supervised by Chengliang Chai.
 \end{itemize}
 
-\section{Research Interests}
-General game agents and general game world models.
-
 \section{Research Experience}
 \datedsubsection{\textbf{Tencent}, \textit{Talent Prog. Intern at Hunyuan LLM}}{Oct.\ 2026 -- Present}
-\begin{itemize}[parsep=0.5ex]
+\begin{itemize}[parsep=0.15ex]
   \item Large Foundation Models, Game Agents, and Game Generation.
 \end{itemize}
 \datedsubsection{\textbf{miHoYo}, \textit{Foundation Model Research Intern}}{Mar.\ 2026 -- Oct.\ 2026}
-\begin{itemize}[parsep=0.5ex]
+\begin{itemize}[parsep=0.15ex]
   \item Game Agents and Game VLA.
 \end{itemize}
 
-\section{Publications}
-\subsection{\textit{Game Agent}}
-\begin{itemize}[parsep=0.7ex]
-  \item \self, ..., Miao Liu, Yiming Li. \textit{GameVerse: Can Vision-Language Models Learn from Video-based Reflection?}. \textbf{ICML 2026}.
-  \item \self, ..., Yiming Li. \textit{Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds}. Under Review. \href{https://huggingface.co/papers/2610.28698}{\textbf{Hugging Face Daily Paper \#3}}.
-  \item \self, ..., Yiming Li. \textit{Towards Generalist Game Agents: A Survey of Foundation Models in Virtual Worlds}. \textbf{TMLR 2026}.
-\end{itemize}
-\subsection{\textit{Spatiotemporal Intelligence}}
-\begin{itemize}[parsep=0.7ex]
-  \item Tianjun Gu\equalcontrib, Tianyu Xin\equalcontrib, \self\equalcontrib, ..., Marco Pavone, Yiming Li. \textit{Towards Spatial Supersensing in the Wild}. \textbf{ECCV 2026}.
-  \item \self, ..., Yiming Li. \textit{Video-Arena: A Scalable Agentic Video Benchmark for Spatiotemporal Capability}. Under Review.
-\end{itemize}
-\subsection{\textit{Data-Centric AI}}
-\begin{itemize}[parsep=0.7ex]
-  \item \self, Chengliang Chai, ..., Ye Yuan, Guoren Wang, Lei Cao. \textit{Handling Label Noise via Instance-Level Difficulty Modeling and Dynamic Optimization}. \textbf{NeurIPS 2025}.
-  \item Chi Zhang\equalcontrib, Huaping Zhong\equalcontrib, \self, ..., Guoren Wang, Conghui He. \textit{Harnessing Diversity for Important Data Selection in Pretraining Large Language Models}. \textbf{ICLR 2025 Spotlight} (Acceptance Rate 3.2\%).
-  \item Zirong Chen\equalcontrib, Fuda Ye\equalcontrib, \self\equalcontrib, ..., Lisheng Duan, Jin Ma, Yongqi Zhang. \textit{SnapBench: Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions}. \textbf{Findings of EMNLP 2026}.
-\end{itemize}
+\section{Selected Publication}
+{\small For more publications, please visit my \href{https://scholar.google.com/citations?user=jZ5fy6kAAAAJ&hl=en}{\textbf{Google Scholar}}.\par}
+{\small $\ast$ Equal contribution / core contributor; $\dagger$ Corresponding author.}
+\publication[publicationred]{ICLR 2027}
+  {Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds}
+  {\self\equalcontrib, Yukun Chen\equalcontrib, Zhihao Yang\equalcontrib, Yue Su, \ldots, Jinkun Hou, Tao Tan, Yinhe Zheng\corresponding, Yiming Li\corresponding.}
+  {Studies how gameplay data, world diversity, and model size scale continued pre-training for embodied agents.}
+  {}
+\publication{arXiv\textquotesingle26}
+  {Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent}
+  {Run Luo\equalcontrib, \self\equalcontrib, Qi Deng\equalcontrib, Yukun Chen\equalcontrib, \ldots, Yinhe Zheng\corresponding, Xiaobo Xia\corresponding, Dawei Jiang\corresponding, Shaoqing Ren\corresponding.}
+  {Combines sparse reasoning, persistent memory, and online reinforcement learning for real-time game play.}
+  {}
+\publication{arXiv\textquotesingle26}
+  {GameDojo: Benchmarking Real-Time Interactive Agents in Video Games}
+  {\self\equalcontrib, Zhihao Yang\equalcontrib, Yukun Chen\equalcontrib, Xingyiliang Yin, \ldots, Run Luo, Zirong Chen, Lu Wang\corresponding, Yiming Li\corresponding.}
+  {Benchmarks interactive agents, learning algorithms, and agent harnesses across 120 boss encounters in 20 games.}
+  {}
+\publication[publicationred]{ICLR 2027}
+  {Video-Arena: A Scalable Agentic Video Benchmark for Spatiotemporal Capability}
+  {\self\equalcontrib, Yukun Chen\equalcontrib, Zhihao Yang\equalcontrib, Yue Su, \ldots, Run Luo, Tao Tan, Yinhe Zheng\corresponding, Yiming Li\corresponding.}
+  {Evaluates event perception, state updates, and world-state tracking in video.}
+  {}
+\publication[publicationred]{ECCV\textquotesingle26}
+  {Towards Spatial Supersensing in the Wild}
+  {Tianjun Gu\equalcontrib, Tianyu Xin\equalcontrib, \self\equalcontrib, Bowen Yang, \ldots, Yucheng Lu, Yinan Han, Marco Pavone, Yiming Li\corresponding.}
+  {Benchmarks spatial supersensing and exposes persistent limitations in tracking world state.}
+  {}
+\publication[publicationred]{TMLR\textquotesingle26}
+  {Towards Generalist Game Agents: A Survey of Foundation Models in Virtual Worlds}
+  {\self\equalcontrib, Dongchen Liu\equalcontrib, Qiyue Zhao\equalcontrib, Tianyu Xin\equalcontrib, \ldots, Xinran Zhang, Yongxuan Li, Zirong Chen, Yiming Li\corresponding.}
+  {Surveys foundation models as generalist game agents, spanning training data, methods, and evaluation benchmarks.}
+  {}
+\publication[publicationred]{ICML\textquotesingle26}
+  {GameVerse: Can Vision-Language Models Learn from Video-based Reflection?}
+  {\self\equalcontrib, Dongchen Liu\equalcontrib, Qiyue Zhao, Jinkun Hou, Xinran Zhang, Qinlei Xie, Miao Liu\corresponding, Yiming Li\corresponding.}
+  {Evaluates reflective visual interaction across 15 popular video games.}
+  {}
+\publication[publicationred]{EMNLP\textquotesingle26}
+  {SnapBench: Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions}
+  {Zirong Chen\equalcontrib, Fuda Ye\equalcontrib, \self, Enjun Du, \ldots, Xinyu Zuo, Lisheng Duan, Jin Ma, Yongqi Zhang\corresponding.}
+  {Benchmarks snap-and-ask multimodal retrieval under controlled image and text corruption.}
+  {}
+\publication[publicationred]{NeurIPS\textquotesingle25}
+  {Handling Label Noise via Instance-Level Difficulty Modeling and Dynamic Optimization}
+  {\self, Chengliang Chai\corresponding, Jingzhe Xu, Chi Zhang, Han Han, Ye Yuan, Guoren Wang, Lei Cao.}
+  {Handles label noise through instance-level difficulty modeling and dynamic optimization without extra hyperparameters.}
+  {}
 
+\publication[publicationred]{ICLR\textquotesingle25 Spotlight}
+  {Harnessing Diversity for Important Data Selection in Pretraining Large Language Models}
+  {Chi Zhang\equalcontrib, Huaping Zhong\equalcontrib, \self, Chengliang Chai\corresponding, \ldots, Ju Fan, Ye Yuan, Guoren Wang, Conghui He\corresponding.}
+  {Uses bandits and influence functions to select data for language model pre-training.}
+  {}
+
+\par\noindent\begin{minipage}{\linewidth}
 \section{Honors \& Awards}
-\begin{itemize}[parsep=0.5ex]
+\begin{itemize}[parsep=0.15ex]
   \item \textbf{National Scholarship}, 2023 \& 2024 --- the highest scholarship for Chinese undergraduates.
   \item \textbf{Xu Teli Scholarship}, 2026 --- BIT's highest scholarship.
   \item Huanlan Scholarship, 2026 --- Tsinghua University.
   \item BYD Scholarship, 2025.
 \end{itemize}
 
+\end{minipage}
+
 \section{Academic Service}
-\begin{itemize}[parsep=0.5ex]
+\begin{itemize}[parsep=0.15ex]
   \item Reviewer: \textbf{ICML 2026 Golden Reviewer}; \textbf{ICLR 2027, 2026}; \textbf{ICML 2026}; \textbf{AAAI 2027}; \textbf{TMLR}.
 \end{itemize}
 
 \section{Hobbies}
-\begin{itemize}[parsep=0.5ex]
+\begin{itemize}[parsep=0.15ex]
   \item \textbf{Sports}: Badminton, Fitness, Tennis.
   \item \textbf{Games}: League of Legends (Master), FPS, RPG \& Action game enthusiast.
 \end{itemize}
