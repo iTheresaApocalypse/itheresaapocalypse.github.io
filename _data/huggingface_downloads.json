@@ -27,16 +27,16 @@
       "CBA-Research/GameScaling-27B-S1-FP8",
       "CBA-Research/GameScaling-27B-S3-FP8"
     ],
-    "total": 69762,
-    "updated_at": "2026-12-22T06:41:47Z"
+    "total": 70174,
+    "updated_at": "2026-12-23T05:57:31Z"
   },
   "gamedojo_dataset": {
     "kind": "datasets",
     "repositories": [
       "THUSI-Lab/GameDojo"
     ],
-    "total": 16959,
-    "updated_at": "2026-12-22T06:41:47Z"
+    "total": 18538,
+    "updated_at": "2026-12-23T05:57:31Z"
   },
   "gamedojo_model": {
     "kind": "models",
@@ -48,23 +48,23 @@
       "mradermacher/GameDojo-4B-GGUF",
       "bartowski/THUSI-Lab_GameDojo-4B-GGUF"
     ],
-    "total": 11489,
-    "updated_at": "2026-12-22T06:41:47Z"
+    "total": 11572,
+    "updated_at": "2026-12-23T05:57:31Z"
   },
   "video_arena": {
     "kind": "datasets",
     "repositories": [
       "THUSI-Lab/Video-Arena"
     ],
-    "total": 3204,
-    "updated_at": "2026-12-22T06:41:47Z"
+    "total": 3313,
+    "updated_at": "2026-12-23T05:57:31Z"
   },
   "vsi_super_wild": {
     "kind": "datasets",
     "repositories": [
       "THUSI-Lab/VSI-Super-Wild"
     ],
-    "total": 5234,
-    "updated_at": "2026-12-22T06:41:47Z"
+    "total": 5253,
+    "updated_at": "2026-12-23T05:57:31Z"
   }
 }
