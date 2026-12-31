@@ -36,8 +36,7 @@ creation: https://huggingface.co/docs/huggingface_hub/package_reference/hf_api
 - Towards Spatial Supersensing in the Wild: lifetime downloads of
   `THUSI-Lab/VSI-Super-Wild` (dataset).
 
-Survey, GameVerse, and Handling show GitHub stars only, as requested; they
-have no Hugging Face counter configured.
+Survey and Handling display only GitHub stars.
 
 These are Hugging Face download events, not unique people. Model and dataset
 download counting follows Hugging Face's respective rules:

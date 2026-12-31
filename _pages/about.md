@@ -171,23 +171,6 @@ redirect_from:
     <p class="home-pub-desc">A survey of foundation models as generalist game agents in virtual worlds, from data to benchmarks.</p>
   </div>
 </article>
-<article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-03-01">
-  <a class="home-pub-figure" href="https://arxiv.org/abs/2603.06656" target="_blank" rel="noopener noreferrer" aria-label="GameVerse: Can Vision-Language Models Learn from Video-based Reflection?">
-    <img src="{{ site.baseurl }}/images/gameverse.png" alt="GameVerse paper figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2603.06656" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">GameVerse:</span><span class="paper-title-subtitle">Can Vision-Language Models Learn from Video-based Reflection?</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Dongchen Liu<sup>*</sup>, Qiyue Zhao, Jinkun Hou, Xinran Zhang, Qinlei Xie, Miao Liu<sup>†</sup>, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, D. Liu<sup>*</sup>, Q. Zhao, J. Hou, X. Zhang, Q. Xie, M. Liu<sup>†</sup>, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">ICML 2026</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2603.06656" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--project" href="https://gameverse-bench.github.io" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/GameVerse" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="gameverse" %}</a>
-</div>
-    <p class="home-pub-desc">A video-game benchmark for reflective visual interaction across 15 popular games.</p>
-  </div>
-</article>
 <article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-07-15">
   <a class="home-pub-figure" href="https://arxiv.org/abs/2607.13681" target="_blank" rel="noopener noreferrer" aria-label="Towards Spatial Supersensing in the Wild">
     <img src="{{ site.baseurl }}/images/vsi-super-wild.png" alt="Towards Spatial Supersensing in the Wild paper figure" loading="lazy">
