@@ -10,12 +10,12 @@ assert.doesNotMatch(html, /data-pub-filter|pub-filter-script|>\s*All\s*<\/button
 
 const articles = [...section.matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/g)];
 const ids = articles.map(([, attrs]) => attrs.match(/\bid="([^"]+)"/)?.[1]);
-assert.deepEqual(ids, ["scaling-in-games", "gamer", "gamedojo"]);
+assert.deepEqual(ids, ["scaling-in-games", "gamer", "gamedojo", "survey", "video-arena"]);
 const keys = include => articles.map(([, , body]) =>
   [...body.matchAll(/{% include ([\w-]+)\.html key="([^"]+)"/g)]
     .filter(([, name]) => name === include)
     .map(([, , key]) => key)
 );
-assert.deepEqual(keys("github-star-count"), [["gamescaling"], ["gamer"], ["gamedojo"]]);
-assert.deepEqual(keys("huggingface-resource-link"), [["gamescaling"], [], ["gamedojo_dataset", "gamedojo_model"]]);
-console.log("Passed: three selected publications in order, no filter, and publication statistics.");
+assert.deepEqual(keys("github-star-count"), [["gamescaling"], ["gamer"], ["gamedojo"], ["survey"], ["video_arena"]]);
+assert.deepEqual(keys("huggingface-resource-link"), [["gamescaling"], [], ["gamedojo_dataset", "gamedojo_model"], [], ["video_arena"]]);
+console.log("Passed: five selected publications in order, no filter, and publication statistics.");

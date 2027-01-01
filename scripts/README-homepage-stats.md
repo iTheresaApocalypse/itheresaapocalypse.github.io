@@ -109,7 +109,7 @@ the updater reads the total maintained by Hugging Face. This does not reconstruc
 day-by-day historical series. For rolling counts M(t), the difference
 M(t) - M(t-1) equals d(t) - d(t-30), not d(t).
 
-The homepage lists GameScaling, Gamer, and GameDojo in that order under
+The homepage lists GameScaling, Gamer, GameDojo, the survey, and Video-Arena in that order under
 Selected Publications. The cards use their source order in `_pages/about.md`.
 
 Run `python3 -m unittest discover -s scripts -p test_homepage_stats.py` to verify

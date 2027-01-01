@@ -130,6 +130,41 @@ redirect_from:
     <p class="home-pub-desc">A controllable benchmark of 120 boss encounters across 20 games for evaluating interactive agents, learning algorithms, and agent harnesses.</p>
   </div>
 </article>
+<article id="survey" class="home-pub-card home-pub-card--first-author">
+  <a class="home-pub-figure" href="https://arxiv.org/abs/2605.09965" target="_blank" rel="noopener noreferrer" aria-label="Towards Generalist Game Agents: A Survey of Foundation Models in Virtual Worlds">
+    <img src="{{ site.baseurl }}/images/game-multiverse.png" alt="Generalist Game Agents survey figure" loading="lazy">
+  </a>
+  <div class="home-pub-copy">
+    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2605.09965" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Towards Generalist Game Agents:</span><span class="paper-title-subtitle">A Survey of Foundation Models in Virtual Worlds</span></a></h3>
+    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Dongchen Liu<sup>*</sup>, Qiyue Zhao<sup>*</sup>, Tianyu Xin<sup>*</sup>, Yue Su<sup>*</sup>, Haisheng Wang, Han Yin, Hongbo Ma, Peize Li, Tianjun Gu, Xiangnan Wu, Xinran Zhang, Yongxuan Li, Zirong Chen, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, D. Liu<sup>*</sup>, Q. Zhao<sup>*</sup>, T. Xin<sup>*</sup>, Y. Su<sup>*</sup>, H. Wang, H. Yin, H. Ma, P. Li, T. Gu, X. Wu, X. Zhang, Y. Li, Z. Chen, Y. Li<sup>†</sup></span></p>
+    <p class="home-pub-venue home-pub-venue--accepted">TMLR 2026</p>
+    <div class="home-pub-links">
+<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2605.09965" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
+<a class="home-pub-link home-pub-link--project" href="https://thusi-lab.github.io/Awesome-LFMs-Play-Games/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
+<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="survey" %}</a>
+<a class="home-pub-link" href="https://thusi-lab.github.io/Awesome-LFMs-Play-Games/#film" rel="noopener noreferrer" target="_blank">▶️ Demo</a>
+</div>
+    <p class="home-pub-desc">A survey of foundation models as generalist game agents in virtual worlds, from data to benchmarks.</p>
+  </div>
+</article>
+<article id="video-arena" class="home-pub-card home-pub-card--first-author">
+  <a class="home-pub-figure" href="https://videoarena-bench.github.io/videos/promo.mp4" target="_blank" rel="noopener noreferrer" aria-label="Watch full demo: Video-Arena: A Scalable Agentic Video Benchmark for Spatiotemporal Capability">
+    <img src="{{ site.baseurl }}/images/previews/video-arena.jpg" alt="Video-Arena project overview" loading="lazy">
+    <video class="home-pub-video" data-src="{{ site.baseurl }}/files/previews/video-arena.mp4" poster="{{ site.baseurl }}/images/previews/video-arena.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+  </a>
+  <div class="home-pub-copy">
+    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.14158" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Video-Arena:</span><span class="paper-title-subtitle">A Scalable Agentic Video Benchmark for Spatiotemporal Capability</span></a></h3>
+    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Yukun Chen<sup>*</sup>, Zhihao Yang<sup>*</sup>, Yue Su, Xiangnan Wu, Zirong Chen, Run Luo, Tao Tan, Yinhe Zheng<sup>†</sup>, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, Y. Chen<sup>*</sup>, Z. Yang<sup>*</sup>, Y. Su, X. Wu, Z. Chen, R. Luo, T. Tan, Y. Zheng<sup>†</sup>, Y. Li<sup>†</sup></span></p>
+    <p class="home-pub-venue home-pub-venue--accepted">ICLR 2027</p>
+    <div class="home-pub-links">
+<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.14158" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
+<a class="home-pub-link home-pub-link--project" href="https://videoarena-bench.github.io/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
+<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/VideoArena" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="video_arena" %}</a>
+{% include huggingface-resource-link.html key="video_arena" name="Video-Arena dataset" label="Dataset" href="https://huggingface.co/datasets/THUSI-Lab/Video-Arena" %}
+<a class="home-pub-link" href="https://videoarena-bench.github.io/videos/promo.mp4" rel="noopener noreferrer" target="_blank">▶️ Demo</a></div>
+    <p class="home-pub-desc">A video benchmark for perceiving events, reading state updates, and tracking an evolving world.</p>
+  </div>
+</article>
   </div>
 </section>
 
@@ -145,6 +180,8 @@ redirect_from:
   Kuan Zhang · College of AI, Tsinghua University
   <small class="footer-credit">Thanks to <a href="https://mingyuouyang.com/">ouyangmingyu</a> for the website template.</small>
 </footer>
+
+{% include pub-video-script.html %}
 
 <script type="module" src="{{ '/assets/js/visitor-globe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script type="module" src="{{ '/assets/js/publication-statistics.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
