@@ -64,14 +64,9 @@ redirect_from:
 
 <hr class="experience-divider">
 <section id="publications" class="home-section home-publications">
-  <div class="publication-heading"><h2>Publications</h2><p class="home-section-subtitle">* equal contribution; † corresponding author</p></div>
-  <div class="home-pub-section--filterable js-pub-filter-root" data-default-filter="selected">
-    <div class="pub-filter-bar" role="group" aria-label="Publication list filter">
-      <button type="button" class="pub-filter__btn pub-filter__btn--active" data-pub-filter="selected" aria-pressed="true">Selected</button>
-      <button type="button" class="pub-filter__btn" data-pub-filter="all" aria-pressed="false">All</button>
-    </div>
-    <div class="home-pub-list">
-<article id="scaling-in-games" data-pin-order="1" class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-10-20">
+  <div class="publication-heading"><h2>Selected Publications</h2><p class="home-section-subtitle">* equal contribution; † corresponding author</p></div>
+  <div class="home-pub-list">
+<article id="scaling-in-games" class="home-pub-card home-pub-card--first-author">
   <a class="home-pub-figure home-pub-figure--grid" href="https://gamescaling.github.io/videos/promo/promo.mp4" target="_blank" rel="noopener noreferrer" aria-label="Watch full demo: Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/images/previews/gamescaling-cover.png">
@@ -92,7 +87,7 @@ redirect_from:
     <p class="home-pub-desc">How gameplay data, world diversity, and model size scale continued pre-training for embodied agents.</p>
   </div>
 </article>
-<article id="gamer" class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-11-13" data-pin-order="2">
+<article id="gamer" class="home-pub-card home-pub-card--first-author">
   <a class="home-pub-figure" href="https://mihoyo-gamer.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/images/previews/gamer-cover.png">
@@ -113,7 +108,7 @@ redirect_from:
     <p class="home-pub-desc">A generalist game agent combining sparse reasoning, persistent memory, and online reinforcement learning for real-time play.</p>
   </div>
 </article>
-<article id="gamedojo" class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-11-23">
+<article id="gamedojo" class="home-pub-card home-pub-card--first-author">
   <a class="home-pub-figure" href="https://gamedojo-benchmark.github.io/#bosses" target="_blank" rel="noopener noreferrer" aria-label="Watch GameDojo boss encounter demos">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="{{ site.baseurl }}/images/previews/gamedojo-showcase-genichiro.jpg">
@@ -135,157 +130,6 @@ redirect_from:
     <p class="home-pub-desc">A controllable benchmark of 120 boss encounters across 20 games for evaluating interactive agents, learning algorithms, and agent harnesses.</p>
   </div>
 </article>
-<article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-10-09">
-  <a class="home-pub-figure" href="https://videoarena-bench.github.io/videos/promo.mp4" target="_blank" rel="noopener noreferrer" aria-label="Watch full demo: Video-Arena: A Scalable Agentic Video Benchmark for Spatiotemporal Capability">
-    <img src="{{ site.baseurl }}/images/previews/video-arena.jpg" alt="Video-Arena project overview" loading="lazy">
-    <video class="home-pub-video" data-src="{{ site.baseurl }}/files/previews/video-arena.mp4" poster="{{ site.baseurl }}/images/previews/video-arena.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.14158" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Video-Arena:</span><span class="paper-title-subtitle">A Scalable Agentic Video Benchmark for Spatiotemporal Capability</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Yukun Chen<sup>*</sup>, Zhihao Yang<sup>*</sup>, Yue Su, Xiangnan Wu, Zirong Chen, Run Luo, Tao Tan, Yinhe Zheng<sup>†</sup>, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, Y. Chen<sup>*</sup>, Z. Yang<sup>*</sup>, Y. Su, X. Wu, Z. Chen, R. Luo, T. Tan, Y. Zheng<sup>†</sup>, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">ICLR 2027</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.14158" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--project" href="https://videoarena-bench.github.io/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/VideoArena" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="video_arena" %}</a>
-{% include huggingface-resource-link.html key="video_arena" name="Video-Arena dataset" label="Dataset" href="https://huggingface.co/datasets/THUSI-Lab/Video-Arena" %}
-<a class="home-pub-link" href="https://videoarena-bench.github.io/videos/promo.mp4" rel="noopener noreferrer" target="_blank">▶️ Demo</a></div>
-    <p class="home-pub-desc">A video benchmark for perceiving events, reading state updates, and tracking an evolving world.</p>
-  </div>
-</article>
-<article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-05-11">
-  <a class="home-pub-figure" href="https://arxiv.org/abs/2605.09965" target="_blank" rel="noopener noreferrer" aria-label="Towards Generalist Game Agents: A Survey of Foundation Models in Virtual Worlds">
-    <img src="{{ site.baseurl }}/images/game-multiverse.png" alt="Generalist Game Agents survey figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2605.09965" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Towards Generalist Game Agents:</span><span class="paper-title-subtitle">A Survey of Foundation Models in Virtual Worlds</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong><sup>*</sup>, Dongchen Liu<sup>*</sup>, Qiyue Zhao<sup>*</sup>, Tianyu Xin<sup>*</sup>, Yue Su<sup>*</sup>, Haisheng Wang, Han Yin, Hongbo Ma, Peize Li, Tianjun Gu, Xiangnan Wu, Xinran Zhang, Yongxuan Li, Zirong Chen, Yiming Li<sup>†</sup></span><span class="author-names-short"><strong>Kuan Zhang</strong><sup>*</sup>, D. Liu<sup>*</sup>, Q. Zhao<sup>*</sup>, T. Xin<sup>*</sup>, Y. Su<sup>*</sup>, H. Wang, H. Yin, H. Ma, P. Li, T. Gu, X. Wu, X. Zhang, Y. Li, Z. Chen, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">TMLR 2026</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2605.09965" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--project" href="https://thusi-lab.github.io/Awesome-LFMs-Play-Games/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="survey" %}</a>
-<a class="home-pub-link" href="https://thusi-lab.github.io/Awesome-LFMs-Play-Games/#film" rel="noopener noreferrer" target="_blank">▶️ Demo</a>
-</div>
-    <p class="home-pub-desc">A survey of foundation models as generalist game agents in virtual worlds, from data to benchmarks.</p>
-  </div>
-</article>
-<article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2026-07-15">
-  <a class="home-pub-figure" href="https://arxiv.org/abs/2607.13681" target="_blank" rel="noopener noreferrer" aria-label="Towards Spatial Supersensing in the Wild">
-    <img src="{{ site.baseurl }}/images/vsi-super-wild.png" alt="Towards Spatial Supersensing in the Wild paper figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2607.13681" target="_blank" rel="noopener noreferrer">Towards Spatial Supersensing in the Wild</a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Tianjun Gu<sup>*</sup>, Tianyu Xin<sup>*</sup>, <strong>Kuan Zhang</strong><sup>*</sup>, Bowen Yang, Kok-Chung Chua, Peize Li, Xinran Zhang, Yupeng Chen, Qiyue Zhao, Qinlei Xie, Jianhang Liu, Yucheng Lu, Yinan Han, Marco Pavone, Yiming Li<sup>†</sup></span><span class="author-names-short">T. Gu<sup>*</sup>, T. Xin<sup>*</sup>, <strong>Kuan Zhang</strong><sup>*</sup>, B. Yang, K. Chua, P. Li, X. Zhang, Y. Chen, Q. Zhao, Q. Xie, J. Liu, Y. Lu, Y. Han, M. Pavone, Y. Li<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">ECCV 2026</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2607.13681" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--project" href="https://vsi-super-wild.github.io/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/THUSI-Lab/VSI-Super-Wild" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="vsi_super_wild" %}</a>
-{% include huggingface-resource-link.html key="vsi_super_wild" name="VSI-Super-Wild dataset" label="Dataset" href="https://huggingface.co/datasets/THUSI-Lab/VSI-Super-Wild" %}
-</div>
-    <p class="home-pub-desc">A spatial supersensing benchmark where strong models still fail to track world state.</p>
-  </div>
-</article>
-<article class="home-pub-card home-pub-card--first-author" data-selected="true" data-published="2025-05-01">
-  <a class="home-pub-figure" href="https://arxiv.org/abs/2505.00812" target="_blank" rel="noopener noreferrer" aria-label="Handling Label Noise via Instance-Level Difficulty Modeling and Dynamic Optimization">
-    <img src="{{ site.baseurl }}/images/noisy-label.png" alt="Handling Label Noise paper figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2505.00812" target="_blank" rel="noopener noreferrer">Handling Label Noise via Instance-Level Difficulty Modeling and Dynamic Optimization</a></h3>
-    <p class="home-pub-authors"><span class="author-names-full"><strong>Kuan Zhang</strong>, Chengliang Chai<sup>†</sup>, Jingzhe Xu, Chi Zhang, Han Han, Ye Yuan, Guoren Wang, Lei Cao</span><span class="author-names-short"><strong>Kuan Zhang</strong>, C. Chai<sup>†</sup>, J. Xu, C. Zhang, H. Han, Y. Yuan, G. Wang, L. Cao</span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">NeurIPS 2025</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2505.00812" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/iTheresaApocalypse/IDO" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub {% include github-star-count.html key="handling" %}</a>
-</div>
-    <p class="home-pub-desc">Instance-level optimization for label noise, without extra hyperparameters.</p>
-  </div>
-</article>
-<article id="pivot" class="home-pub-card" data-selected="false" data-published="2026-10-29">
-  <a class="home-pub-figure" href="https://zhihaoyang30.github.io/PIVOT/" target="_blank" rel="noopener noreferrer" aria-label="PIVOT: Progressive Intervention via Online Teacher Correction">
-    <img src="https://zhihaoyang30.github.io/PIVOT/assets/overview.svg" alt="PIVOT framework: student attempts, teacher corrections, and student continuations with RLVR and token-level KL supervision" loading="lazy">
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.40576" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">PIVOT:</span><span class="paper-title-subtitle">Progressive Intervention via Online Teacher Correction</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Zhihao Yang<sup>*</sup>, Boyuan Zheng<sup>*</sup>, Puhui Tan<sup>*</sup>, Yukun Chen, <strong>Kuan Zhang</strong>, Longze Chen, Jiaming Li, Renke Shan, Lu Wang<sup>†</sup>, Xianpei Han<sup>†</sup></span><span class="author-names-short">Z. Yang<sup>*</sup>, B. Zheng<sup>*</sup>, P. Tan<sup>*</sup>, Y. Chen, <strong>Kuan Zhang</strong>, L. Chen, J. Li, R. Shan, L. Wang<sup>†</sup>, X. Han<sup>†</sup></span></p>
-    <p class="home-pub-venue">arXiv 2026</p>
-    <div class="home-pub-links">
-      <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.40576" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-      <a class="home-pub-link home-pub-link--project" href="https://zhihaoyang30.github.io/PIVOT/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-    </div>
-    <p class="home-pub-desc">Online teacher corrections and token-level supervision improve RLVR on hard logic games and mathematical reasoning.</p>
-  </div>
-</article>
-<article class="home-pub-card" data-selected="false" data-published="2026-10-15">
-  <a class="home-pub-figure" href="https://selen-suyue.github.io/OneWMNet/" target="_blank" rel="noopener noreferrer" aria-label="OneWM: Can World and Action Modeling Benefit Each Other under Unified Causal Training?">
-    <img src="{{ site.baseurl }}/images/onewm-method.webp" alt="OneWM architecture for unified causal world and action modeling" loading="lazy">
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.21095" target="_blank" rel="noopener noreferrer">Can World and Action Modeling Benefit Each Other under Unified Causal Training?</a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Yue Su<sup>*</sup>, Bokai Lin<sup>*</sup>, Xinkai Wang<sup>*</sup>, Chubin Zhang, Xiangnan Wu, <strong>Kuan Zhang</strong>, Weiyang Jin, Jiwen Yu, Yiming Li, Cewu Lu, Lixin Yang<sup>†</sup>, Xihui Liu<sup>†</sup></span><span class="author-names-short">Y. Su<sup>*</sup>, B. Lin<sup>*</sup>, X. Wang<sup>*</sup>, C. Zhang, X. Wu, <strong>Kuan Zhang</strong>, W. Jin, J. Yu, Y. Li, C. Lu, L. Yang<sup>†</sup>, X. Liu<sup>†</sup></span></p>
-    <p class="home-pub-venue">arXiv 2026</p>
-    <div class="home-pub-links">
-      <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.21095" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-      <a class="home-pub-link home-pub-link--project" href="https://selen-suyue.github.io/OneWMNet/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-      <a class="home-pub-link home-pub-link--code" href="https://github.com/Interactive-Active-AI/OneWM" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub</a>
-    </div>
-    <p class="home-pub-desc">Unified causal training lets world prediction and action learning improve each other.</p>
-  </div>
-</article>
-<article id="skill-adaptation" class="home-pub-card" data-selected="false" data-published="2026-10-10">
-  <a class="home-pub-figure" href="https://zhihaoyang30.github.io/skill-adaptation/" target="_blank" rel="noopener noreferrer" aria-label="Evolving to Match Capabilities: Improving Harness Self-Evolution via Skill Adaptation">
-    <img src="https://zhihaoyang30.github.io/skill-adaptation/assets/fig3_pipeline.png" alt="Skill adaptation pipeline: constructing a meta-skill from failure analysis to guide harness self-evolution" loading="lazy">
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2610.33024" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">Evolving to Match Capabilities:</span><span class="paper-title-subtitle">Improving Harness Self-Evolution via Skill Adaptation</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Zhihao Yang<sup>*</sup>, Haojin Wang<sup>*</sup>, Juncheng Wu<sup>*</sup>, <strong>Kuan Zhang</strong>, Yukun Chen, Run Luo, Yaojie Lu, Yuyin Zhou, Lu Wang<sup>†</sup>, Xianpei Han<sup>†</sup></span><span class="author-names-short">Z. Yang<sup>*</sup>, H. Wang<sup>*</sup>, J. Wu<sup>*</sup>, <strong>Kuan Zhang</strong>, Y. Chen, R. Luo, Y. Lu, Y. Zhou, L. Wang<sup>†</sup>, X. Han<sup>†</sup></span></p>
-    <p class="home-pub-venue">arXiv 2026</p>
-    <div class="home-pub-links">
-      <a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2610.33024" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-      <a class="home-pub-link home-pub-link--project" href="https://zhihaoyang30.github.io/skill-adaptation/" rel="noopener noreferrer" target="_blank">🌐 Project Page</a>
-      <a class="home-pub-link home-pub-link--code" href="https://github.com/zhihaoyang30/skill-adaptation-code" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub</a>
-    </div>
-    <p class="home-pub-desc">Adapting skills to model capabilities improves harness self-evolution without updating model parameters.</p>
-  </div>
-</article>
-<article class="home-pub-card" data-selected="false" data-published="2026-08-30">
-  <a class="home-pub-figure" href="https://arxiv.org/abs/2608.29607" target="_blank" rel="noopener noreferrer" aria-label="SnapBench: Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions">
-    <img src="{{ site.baseurl }}/images/snapbench.jpg" alt="SnapBench paper figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://arxiv.org/abs/2608.29607" target="_blank" rel="noopener noreferrer"><span class="paper-title-name">SnapBench:</span><span class="paper-title-subtitle">Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions</span></a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Zirong Chen<sup>*</sup>, Fuda Ye<sup>*</sup>, <strong>Kuan Zhang</strong>, Enjun Du, Junfu Pu, Xinlei Wang, Xinyu Zuo, Lisheng Duan, Jin Ma, Yongqi Zhang<sup>†</sup></span><span class="author-names-short">Z. Chen<sup>*</sup>, F. Ye<sup>*</sup>, <strong>Kuan Zhang</strong>, E. Du, J. Pu, X. Wang, X. Zuo, L. Duan, J. Ma, Y. Zhang<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">EMNLP 2026 Findings</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://arxiv.org/abs/2608.29607" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/zrchen03/SnapBench" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub</a>
-<a class="home-pub-link home-pub-link--dataset" href="https://huggingface.co/datasets/yefd/SnapBench" rel="noopener noreferrer" target="_blank">{% include huggingface-icon.html %} Dataset</a>
-</div>
-    <p class="home-pub-desc">A paired benchmark for snap-and-ask retrieval under controlled image and text corruption.</p>
-  </div>
-</article>
-<article class="home-pub-card" data-selected="false" data-published="2025">
-  <a class="home-pub-figure" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/b588d9b67932b459ea66ff6e2804c6b3-Abstract-Conference.html" target="_blank" rel="noopener noreferrer" aria-label="Harnessing Diversity for Important Data Selection in Pretraining Large Language Models">
-    <img src="{{ site.baseurl }}/images/harnessing.png" alt="Harnessing Diversity paper figure" loading="lazy">
-
-  </a>
-  <div class="home-pub-copy">
-    <h3 class="home-pub-title"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/b588d9b67932b459ea66ff6e2804c6b3-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Harnessing Diversity for Important Data Selection in Pretraining Large Language Models</a></h3>
-    <p class="home-pub-authors"><span class="author-names-full">Chi Zhang<sup>*</sup>, Huaping Zhong<sup>*</sup>, <strong>Kuan Zhang</strong>, Chengliang Chai<sup>†</sup>, Rui Wang, Xinlin Zhuang, Tianyi Bai, Qiu Jiantao, Lei Cao, Ju Fan, Ye Yuan, Guoren Wang, Conghui He<sup>†</sup></span><span class="author-names-short">C. Zhang<sup>*</sup>, H. Zhong<sup>*</sup>, <strong>Kuan Zhang</strong>, C. Chai<sup>†</sup>, R. Wang, X. Zhuang, T. Bai, Q. Jiantao, L. Cao, J. Fan, Y. Yuan, G. Wang, C. He<sup>†</sup></span></p>
-    <p class="home-pub-venue home-pub-venue--accepted">ICLR 2025 Spotlight</p>
-    <div class="home-pub-links">
-<a class="home-pub-link home-pub-link--pdf" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/b588d9b67932b459ea66ff6e2804c6b3-Abstract-Conference.html" rel="noopener noreferrer" target="_blank">{% include arxiv-icon.html %} Paper</a>
-<a class="home-pub-link home-pub-link--code" href="https://github.com/iTheresaApocalypse/Quad" rel="noopener noreferrer" target="_blank">{% include github-icon.html %} GitHub</a>
-</div>
-    <p class="home-pub-desc">Bandits and influence functions for selecting pretraining data.</p>
-  </div>
-</article>
-    </div>
   </div>
 </section>
 
@@ -301,9 +145,6 @@ redirect_from:
   Kuan Zhang · College of AI, Tsinghua University
   <small class="footer-credit">Thanks to <a href="https://mingyuouyang.com/">ouyangmingyu</a> for the website template.</small>
 </footer>
-
-{% include pub-filter-script.html %}
-{% include pub-video-script.html %}
 
 <script type="module" src="{{ '/assets/js/visitor-globe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script type="module" src="{{ '/assets/js/publication-statistics.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

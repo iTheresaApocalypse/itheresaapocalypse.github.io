@@ -109,14 +109,11 @@ the updater reads the total maintained by Hugging Face. This does not reconstruc
 day-by-day historical series. For rolling counts M(t), the difference
 M(t) - M(t-1) equals d(t) - d(t-30), not d(t).
 
-The Selected filter preserves the curated source order. All sorts descending
-by each card's `data-published` date, independently of pinning. The eight arXiv
-papers use first-submission dates from the official arXiv API; Harnessing
-Diversity has year precision (2025). Switching back to Selected restores the
-curated order.
+The homepage lists GameScaling, Gamer, and GameDojo in that order under
+Selected Publications. The cards use their source order in `_pages/about.md`.
 
 Run `python3 -m unittest discover -s scripts -p test_homepage_stats.py` to verify
 count validation, complete lifetime totals, partial-failure retention and
 GitHub token isolation. `python3 scripts/update_homepage_stats.py` fetches live
 counts and updates the local JSON files.
-`node scripts/test_publication_filter.cjs` verifies the two ordering modes.
+`node scripts/test_publication_filter.cjs` checks the selection, order, and statistics links.
