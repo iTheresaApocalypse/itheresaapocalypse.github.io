@@ -85,7 +85,31 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
+{% if page.url == "/" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ canonical_url | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "name": {{ site.author.name | jsonify }},
+        "alternateName": "张宽",
+        "url": {{ canonical_url | jsonify }},
+        "image": {{ site.author.avatar | prepend: "/images/" | absolute_url | jsonify }},
+        "jobTitle": "Ph.D. Candidate",
+        "affiliation": {"@type": "CollegeOrUniversity", "name": "Tsinghua University"},
+        "sameAs": [
+          {{ site.author.googlescholar | jsonify }},
+          "https://github.com/iTheresaApocalypse",
+          {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | append: "/" | jsonify }},
+          {{ site.author.twitter | prepend: "https://x.com/" | jsonify }}
+        ]
+      }
+    }
+  </script>
+{% elsif site.social and site.social.links %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
@@ -118,8 +142,9 @@
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}
-{% if page.excerpt %}
-  <meta property="og:description" name="description" content="{{ seo_description }}">
+{% if page.description or page.excerpt %}
+  <meta name="description" content="{{ seo_description }}">
+  <meta property="og:description" content="{{ seo_description }}">
 {% elsif site.og_description %}
   <meta property="og:description" name="description" content="{{ site.og_description }}">
 {% endif %}

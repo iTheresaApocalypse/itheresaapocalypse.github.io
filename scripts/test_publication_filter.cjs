@@ -18,4 +18,12 @@ const keys = include => articles.map(([, , body]) =>
 );
 assert.deepEqual(keys("github-star-count"), [["gamescaling"], ["gamer"], ["gamedojo"], ["survey"], ["video_arena"]]);
 assert.deepEqual(keys("huggingface-resource-link"), [["gamescaling"], [], ["gamedojo_dataset", "gamedojo_model"], [], ["video_arena"]]);
+const publicationPage = fs.readFileSync(path.join(__dirname, "../_pages/publications.html"), "utf8");
+assert.match(publicationPage, /^redirect_to: "\/#publications"$/m);
+assert.match(publicationPage, /^sitemap: false$/m);
+const sitemap = fs.readFileSync(path.join(__dirname, "../_pages/sitemap.md"), "utf8");
+assert.deepEqual([...sitemap.matchAll(/'\/#([\w-]+)' \| relative_url/g)].map(match => match[1]), ids);
+for (const id of ids.slice(0, 3)) {
+  assert.ok(html.split('<section id="education"')[0].includes('href="#' + id + '"'));
+}
 console.log("Passed: five selected publications in order, no filter, and publication statistics.");

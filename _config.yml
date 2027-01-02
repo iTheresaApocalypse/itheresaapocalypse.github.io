@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "KiKi's Website"
 title_separator          : "-"
 name                     : &name "Kuan Zhang (张宽)"
-description              : &description "personal description"
+description              : &description "Kuan Zhang researches generalist game agents and virtual world generation at Tsinghua University."
 url                      : https://itheresaapocalypse.github.io # the base hostname & protocol for your site e.g. "https://itheresaapocalypse.github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # user site at domain root; use "/repo-name" only for project pages
 repository               : "iTheresaApocalypse/itheresaapocalypse.github.io"
@@ -166,8 +166,23 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # AcademicPages examples, including sample paper downloads and generator data.
+  - markdown_generator
+  - _portfolio
+  - _posts
+  - _talks
+  - _teaching
+  - talkmap
+  - assets/data/README-globe-regions.md
+  - files/previews/README.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - files/bibtex1.bib
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
